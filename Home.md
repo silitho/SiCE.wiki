@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+# SiCE Help
+
 SiCE is a classical UCI chess engine with around 40 playing styles, human-like levels and an
 explainable evaluation. This wiki describes how to start it, all options and commands, and the
 tools for training, analysis and tuning.
