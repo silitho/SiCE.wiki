@@ -1,6 +1,6 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
-Option names are case-insensitive. Spin values outside the range are clamped to the
+Option names are case-insensitive. Spin values outside the range, however large, are clamped to the
 nearest valid value (with an `info string warning`). `<empty>` means an empty string.
 
 | Option | Type | Default | Range | Effect |
