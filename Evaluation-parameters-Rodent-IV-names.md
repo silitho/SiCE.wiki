@@ -93,3 +93,25 @@ White's pieces are more mobile: 26 safe squares against 22 (+0.17).
   square and mobility. It is only named if that value is clearly negative.
 - In drawish endgames a line says how much of the advantage counts, as `Draw scale` in `eval`.
 - If the game is over, only the result is shown. To compare two moves, use `why <move>`.
+
+## Explanations in German
+
+With the option `Language` set to `German`, `explain`, `why` and `hint` (also `hint 1` to `hint 3`)
+answer in German:
+
+```
+setoption name Language value German
+fen 6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1
+hint 1
+Thema: Matt in 1
+hint 2
+Figur: Turm auf a1
+hint 3
+Tipp: Ra8# (a1a8), Wert #1
+```
+
+- To keep the setting, write `Language = German` into `sice.ini`. For a single call use
+  `sice --option Language=German explain "<FEN>"`.
+- The statements, numbers and moves are the same in both languages. Moves keep the English piece
+  letters (`Nf3`), because SiCE also reads them that way.
+- All other output stays English, for example `eval`, `threat`, `train` and `annotate`.

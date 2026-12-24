@@ -71,6 +71,7 @@ nearest valid value (with an `info string warning`). `<empty>` means an empty st
 | `UCI_AnalyseMode` | check | false | – | Set by the GUI during analysis: no opening book (local or online) and no contempt (`Contempt`, `UCI_Opponent`, `UCI_RatingAdv` are ignored). |
 | `PrintPv` | check | true | – | Rodent option: false suppresses the `info depth … pv` and `currmove` lines (only `bestmove` is sent). |
 | `Taunting` | check | false | – | After each search a short comment on the game as `info string` (see *Playing strength and style*). |
+| `Language` | combo | `English` | English, German | Language of `explain`, `why` and `hint`, see [Explanations in German](https://github.com/silitho/SiCE/wiki/Evaluation-parameters-Rodent-IV-names#explanations-in-german). |
 | `CastleNotation` | combo | `move` | move, O-O, take | How castling is sent in standard chess: `e1g1` (move), `O-O`/`O-O-O`, or king takes rook (`e1h1`, take). Input accepts all three. Chess960 always uses king takes rook. |
 | `UCI_ShowWDL` | check | false | – | Adds `wdl <win> <draw> <loss>` (per mille) to the `info` lines (see *Search output*). |
 | `NormalizeEval` | check | false | – | Calibrated scores: the shown `score cp` is scaled so that +1.00 means a 50 % chance to win at this point of the game (see *Search output*). The search itself is unchanged. |
