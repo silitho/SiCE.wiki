@@ -83,7 +83,7 @@ nearest valid value (with an `info string warning`). `<empty>` means an empty st
 | `RandomSeed` | spin | 0 | 0–2147483647 | 0 = new random seed per game; otherwise fixed seed for all random decisions (reproducible tests). |
 | `Debug Log File` | string | `<empty>` | path | Logs all input (`>>`) and output (`<<`) with time stamps. |
 | `Minimal Reporting` | spin | 0 | 0–100 | No `info` lines for search depths below this value (0 = all lines); see *Search output*. |
-| `Tactical Mode` | check | false | – | Analysis mode that finds combinations faster: no razoring, reverse futility, futility or late move pruning, milder late move reductions, longer extensions. Plays weaker in games. |
+| `Tactical Mode` | check | false | – | Analysis mode with less pruning, for combinations that the normal search misses: no razoring, reverse futility, futility or late move pruning, milder late move reductions, longer extensions. Plays weaker in games. |
 | `Tactical Threads` | spin | 0 | 0–255 | Only this many of the threads search as in `Tactical Mode`, the others search normally. Needs `Threads` above 1: the main thread always searches normally, so at most `Threads` − 1 have an effect. No effect with `Tactical Mode`, which already covers all threads. In tests the normal search solved more puzzles, see [EPD test suites](https://github.com/silitho/SiCE/wiki/EPD-test-suites). |
 | `Use LMR` | check | true | – | Late move reductions on/off. |
 | `Null Move Pruning` | check | true | – | Null move pruning on/off (off helps in zugzwang-heavy endgame analysis). |

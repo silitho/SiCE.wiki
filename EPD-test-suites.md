@@ -24,5 +24,6 @@ Time: 27883
 `epd` also shows whether `Tactical Mode` or `Tactical Threads` help on your positions, for example
 `sice --threads 4 --option "Tactical Threads=1" epd <file> 1000`. In our test they did not: with
 4 threads and 0.25 seconds per position on 605 hard Lichess puzzles, the normal search solved
-76 %, one tactical thread 73 %, three 69 % and `Tactical Mode` 68 %. Some puzzles were solved only
+76 %, one tactical thread 73 %, three 69 % and `Tactical Mode` 68 %; with 1 second on an Apple M4
+94, 94, 92 and 90 %. Some puzzles were solved only
 with less pruning, so they can still be worth a try when an analysis seems to miss something.
