@@ -6,7 +6,9 @@ same as in UCI mode.
 
 - `protover 2` is answered with the features (`ping`, `setboard`, `usermove`, `time`, `draw`,
   `analyze`, `memory`, `smp`, `egt="syzygy"`, variants `normal` and `fischerandom`) and one
-  `feature option=…` per UCI option (without `UCI_EngineAbout`), so the GUI can show the engine settings.
+  `feature option=…` per UCI option, so the GUI can show the engine settings.
+  Not listed are `Hash`, `Threads` and `SyzygyPath` (set with `memory`, `cores` and `egtpath`),
+  `Ponder`, `UCI_Chess960` and `UCI_EngineAbout`.
 - Supported commands: `new`, `variant`, `force`, `go`, `playother`, `usermove` (and plain
   moves), `?` (move now), `level`, `st`, `sd`, `time`, `otim`, `post`, `nopost`, `setboard`,
   `undo`, `remove`, `analyze`, `exit`, `ping`, `result`, `memory` (sets `Hash`), `cores`

@@ -24,6 +24,10 @@ at once, without a search. Not used for `go infinite`, `go ponder`, `go mate`, `
   `books/<name>` and `<name>` next to the SiCE program.
 - **Missing file:** `info string error: book not found: <name>`; SiCE plays without that book.
   Book paths from personality profiles that do not exist are skipped silently.
+- **Empty or damaged file:** `info string error: book is empty: <name>` or
+  `info string error: book is damaged: <name>`; SiCE plays without that book. A book counts as
+  damaged if its size is not a multiple of 16 bytes or its entries are not sorted by key, for
+  example after an interrupted download or if the file is not a Polyglot book.
 
 ## Checking the book in console mode
 
