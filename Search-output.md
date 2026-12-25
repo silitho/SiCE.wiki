@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Suchausgabe)
+
 After each completed iteration SiCE prints
 `info depth … seldepth … multipv … score cp|mate … nodes … nps … hashfull … tbhits … time … pv …`.
 `score cp` is in centipawns from the side to move, `score mate n` counts moves (negative:

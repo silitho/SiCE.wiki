@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Tuner-DE)
+
 `tuner` is a separate program (build target `tuner`, not part of `sice`). It tunes the
 evaluation parameters with the Texel method on positions with known game results and writes the
 result as a personality profile that `PersonalityFile` can load.

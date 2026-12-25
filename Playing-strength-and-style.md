@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Spielstärke-und-Stil)
+
 Without a profile and with `UCI_LimitStrength` = false SiCE plays at full strength.
 
 - **`UCI_LimitStrength` + `UCI_Elo`:** the Elo sets `NpsLimit`, `EvalBlur` and the book depth

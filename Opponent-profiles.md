@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Gegner-Steckbriefe)
+
 All 40 profiles of SiCE in five groups. Choose an opponent with the option `Personality` (in your chess app) or in console mode with `profile <name>.txt`; `swapper` is not in the list and can only be loaded this way.
 
 The profiles are settings. The descriptions say what these settings do and do not claim that SiCE plays like the person of the same name.

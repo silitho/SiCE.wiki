@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Position-learning)
+
 Mit `PositionLearning` = true lernt SiCE über Partien hinweg aus seinen Fehlern, wie das
 Stellungslernen von Crafty. Nach jeder eigenen Partiesuche (mit Uhr oder `movetime`, bei voller
 Stärke, nicht in der Analyse) vergleicht es die Bewertung mit der seiner vorigen Suche. Fiel sie um

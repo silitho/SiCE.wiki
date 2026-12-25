@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Konsolenmodus)
+
 If the first input line is not `uci`, SiCE starts in console mode for playing without a GUI.
 After every move the board is shown; SiCE answers automatically (it plays Black after `new`).
 

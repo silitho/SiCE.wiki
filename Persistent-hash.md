@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Dauerhafte-Hashtabelle)
+
 For long analyses and correspondence games the hash table can be kept on disk:
 `setoption name Hash File value <file>`, then `setoption name Save Hash to File` after the
 analysis, and later `setoption name Load Hash from File` to continue where you stopped. The

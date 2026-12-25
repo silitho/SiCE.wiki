@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Die-Suche-tunen-SPSA)
+
 The search constants (pruning margins, reductions, depth limits, aspiration window) are UCI
 options of their own, so that SPSA tuners can change them:
 

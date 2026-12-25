@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/EPD-test-suites)
+
 `epd <file> [ms]` (UCI-Modus, Konsolenmodus oder `sice epd <file> [ms]` auf der Kommandozeile) liest
 EPD-Stellungen mit den Operationen `bm` (bester Zug) und/oder `am` (zu vermeidender Zug), durchsucht
 jede `ms` Millisekunden (Standard 1000) und zählt eine Stellung als gelöst, wenn der bestmove einer

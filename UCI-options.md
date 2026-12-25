@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/UCI-Optionen)
+
 Option names are case-insensitive. Spin values outside the range, however large, are clamped to the
 nearest valid value (with an `info string warning`). `<empty>` means an empty string.
 

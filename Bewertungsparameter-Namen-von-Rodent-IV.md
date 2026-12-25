@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Evaluation-parameters-Rodent-IV-names)
+
 Neben den Optionen oben listet `uci` die Bewertungsparameter von Rodent IV unter ihren
 ursprünglichen Namen. Die Standardwerte sind die Werte von Rodent nach Texel-Tuning an
 Selbstspielpartien von SiCE (Version 0.3.23) und einer Anpassung an Bewertungen von Stockfish

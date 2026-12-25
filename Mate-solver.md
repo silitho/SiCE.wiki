@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Mattlöser)
+
 `go mate <n>` asks: can the side to move force mate in at most n moves? A proof-number search
 answers it. It is made for chess problems and proves its answer against every defence:
 

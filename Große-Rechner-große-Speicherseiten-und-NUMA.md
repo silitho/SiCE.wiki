@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Large-machines-large-pages-and-NUMA)
+
 - **`Large Pages`** (Standard an): Die Hashtabelle verlangt große Speicherseiten, was
   Adressübersetzung spart und große Tabellen schneller macht (in einem Test unter Linux etwa 15–20 %
   mehr Knoten pro Sekunde mit 1 GB Hash). Linux nutzt Transparent Huge Pages (sofern nicht auf

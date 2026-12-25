@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Große-Rechner-große-Speicherseiten-und-NUMA)
+
 - **`Large Pages`** (default on): the hash table asks for large memory pages, which saves
   address translation and makes big tables faster (about 15–20 % more nodes per second with
   1 GB hash in a test on Linux). Linux uses transparent huge pages (unless they are set to

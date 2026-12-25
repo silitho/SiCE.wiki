@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Search-output)
+
 Nach jeder abgeschlossenen Iteration gibt SiCE
 `info depth … seldepth … multipv … score cp|mate … nodes … nps … hashfull … tbhits … time … pv …`
 aus. `score cp` ist in Centipawns aus Sicht der Seite am Zug, `score mate n` zählt Züge (negativ:

@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Eröffnungsbuch)
+
 SiCE reads Polyglot books (`.bin`). With `OwnBook` = true it asks `GuideBookFile` first and
 then `MainBookFile` (alias `BookFile`) before every search; on a hit it answers `bestmove`
 at once, without a search. Not used for `go infinite`, `go ponder`, `go mate`, `go searchmoves` and in Chess960 mode.

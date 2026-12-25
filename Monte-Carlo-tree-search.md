@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Monte-Carlo-Baumsuche)
+
 `setoption name Use MCTS value true` replaces the alpha-beta search by a Monte Carlo tree search
 (UCT). It plays differently and gives cheap additional lines with `MultiPV`, but it is clearly
 weaker than the normal search; use it for analysis or variety, not for maximum strength.

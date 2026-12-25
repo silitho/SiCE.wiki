@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/XBoard-protocol)
+
 Für WinBoard, XBoard und andere Oberflächen ohne UCI spricht SiCE das XBoard/CECP-Protokoll
 (Version 2). Es startet, wenn die erste Eingabe `xboard` ist. Suche, Optionen und Stärke sind wie im
 UCI-Modus.

@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Benchmark)
+
 `bench [depth]` (UCI-Modus, Konsolenmodus oder `sice bench [depth]` auf der Kommandozeile)
 durchsucht 34 feste Stellungen bis zu einer festen Tiefe (Standard 13) mit `Threads` = 1 und
 `Hash` = 16 MB, ohne Buch und Tablebases. Transpositionstabelle und History werden vor jeder

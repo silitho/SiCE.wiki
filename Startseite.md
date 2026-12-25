@@ -2,7 +2,7 @@
 
 # SiCE-Hilfe
 
-[English](https://github.com/silitho/SiCE/wiki)
+[English original](https://github.com/silitho/SiCE/wiki)
 
 SiCE ist eine klassische UCI-Schachengine mit rund 40 Spielstilen, menschlichen Stufen und einer
 erklärbaren Bewertung. Dieses Wiki beschreibt den Start, alle Optionen und Befehle und die

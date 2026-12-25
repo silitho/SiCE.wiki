@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Eine-Änderung-testen-SPRT)
+
 `tools/sprt/sprt.py` finds out whether a changed SiCE plays better than the old one. Instead of
 a fixed number of games it runs a sequential probability ratio test (SPRT): the match goes on
 until the result is clear. Clear gains and losses end early, close calls take longer. It needs

@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Benchmark-DE)
+
 `bench [depth]` (UCI mode, console mode or `sice bench [depth]` on the command line) searches
 34 fixed positions to a fixed depth (default 13) with `Threads` = 1 and `Hash` = 16 MB, without
 book and tablebases. The transposition table and the history are cleared before every position,

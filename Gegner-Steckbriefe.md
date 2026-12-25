@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Opponent-profiles)
+
 Alle 40 Profile von SiCE in fünf Gruppen. Du wählst einen Gegner mit der Option `Personality` (in deiner Schach-App) oder im Konsolenmodus mit `profile <name>.txt`; `swapper` steht nicht in der Liste und wird nur so geladen.
 
 Die Profile sind Einstellungen. Die Beschreibungen sagen, was diese Einstellungen tun, und behaupten nicht, dass SiCE wie die Person gleichen Namens spielt.

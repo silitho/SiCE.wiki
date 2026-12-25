@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Speed-test)
+
 `speedtest [seconds]` (UCI-Modus, Konsolenmodus oder `sice --threads 4 speedtest` auf der
 Kommandozeile) misst, wie schnell SiCE mit mehreren Threads sucht. Es durchsucht die 34 Stellungen
 von `bench` zweimal: erst mit 1 Thread, dann mit der in `Threads` gesetzten Zahl. Jeder Lauf dauert

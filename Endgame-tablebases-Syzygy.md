@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Endspiel-Tablebases-Syzygy)
+
 `setoption name SyzygyPath value <folders>` loads Syzygy tables (`.rtbw` WDL and `.rtbz` DTZ,
 up to 7 pieces) via Fathom. Several folders are separated by `:` (macOS, Linux) or `;`
 (Windows). SiCE answers `info string syzygy: <n> tables, max <k> pieces`, or

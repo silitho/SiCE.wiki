@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/UCI-Befehle)
+
 SiCE implements the UCI protocol (April 2006): `uci`, `isready`, `ucinewgame`,
 `position startpos|fen <FEN> [moves …]`, `go`, `stop`, `ponderhit`, `setoption`, `quit`.
 

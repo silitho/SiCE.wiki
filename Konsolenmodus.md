@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Console-mode)
+
 Ist die erste Eingabezeile nicht `uci`, startet SiCE im Konsolenmodus, in dem du ohne Oberfläche
 spielst. Nach jedem Zug wird das Brett gezeigt; SiCE antwortet von selbst (nach `new` spielt es
 Schwarz).

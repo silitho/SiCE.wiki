@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/UCI-options)
+
 Bei den Optionsnamen ist Groß- und Kleinschreibung egal. Spin-Werte außerhalb des Bereichs, auch
 sehr große, werden auf den nächsten gültigen Wert begrenzt (mit einem `info string warning`).
 `<empty>` heißt leere Zeichenkette.

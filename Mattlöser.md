@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Mate-solver)
+
 `go mate <n>` fragt: Kann die Seite am Zug in höchstens n Zügen Matt erzwingen? Eine
 Beweiszahlensuche beantwortet das. Sie ist für Schachprobleme gemacht und beweist ihre Antwort gegen
 jede Verteidigung:

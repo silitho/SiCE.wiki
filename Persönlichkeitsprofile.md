@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Personality-profiles)
+
 `setoption name PersonalityFile value <file>` lädt ein Rodent-IV-Persönlichkeitsprofil unverändert.
 Ein Profil ist eine Textdatei mit je einem `setoption name <Name> value <Value>` pro Zeile; leere
 Zeilen und Zeilen, die mit `;` oder `#` beginnen, werden ignoriert. Im Konsolenmodus nimm

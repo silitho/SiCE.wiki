@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Startseite](https://github.com/silitho/SiCE/wiki/Startseite) · [English](https://github.com/silitho/SiCE/wiki/Endgame-tablebases-Syzygy)
+
 `setoption name SyzygyPath value <folders>` lädt Syzygy-Tabellen (`.rtbw` WDL und `.rtbz` DTZ, bis
 zu 7 Steine) über Fathom. Mehrere Ordner werden durch `:` (macOS, Linux) oder `;` (Windows)
 getrennt. SiCE antwortet `info string syzygy: <n> tables, max <k> pieces` oder

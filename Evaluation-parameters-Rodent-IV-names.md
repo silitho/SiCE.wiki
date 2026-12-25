@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Bewertungsparameter-Namen-von-Rodent-IV)
+
 Besides the options above, `uci` lists the evaluation parameters of Rodent IV under their
 original names. The defaults are Rodent's values after Texel tuning on SiCE self-play games (version 0.3.23) and a fit to Stockfish scores (version 0.3.68). They can be set with `setoption` and by personality profiles. Names are case-insensitive.
 

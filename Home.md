@@ -2,7 +2,7 @@
 
 # SiCE Help
 
-[Deutsch](https://github.com/silitho/SiCE/wiki/Startseite)
+[Deutsche Übersetzung](https://github.com/silitho/SiCE/wiki/Startseite)
 
 SiCE is a classical UCI chess engine with around 40 playing styles, human-like levels and an
 explainable evaluation. This wiki describes how to start it, all options and commands, and the

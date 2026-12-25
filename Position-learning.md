@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Stellungslernen)
+
 With `PositionLearning` = true SiCE learns from its own mistakes across games, like Crafty's
 position learning. After each of its own game searches (with a clock or `movetime`, at full
 strength, not in analysis) it compares the score with that of its previous own search. If the

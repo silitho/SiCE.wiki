@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/EPD-Testsuiten)
+
 `epd <file> [ms]` (UCI mode, console mode or `sice epd <file> [ms]` on the command line) reads
 EPD positions with the operations `bm` (best move) and/or `am` (move to avoid), searches each
 for `ms` milliseconds (default 1000) and counts a position as solved when the bestmove is one of

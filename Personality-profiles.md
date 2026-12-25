@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Persönlichkeitsprofile)
+
 `setoption name PersonalityFile value <file>` loads a Rodent IV personality profile unchanged.
 A profile is a text file with one `setoption name <Name> value <Value>` per line; empty lines
 and lines starting with `;` or `#` are ignored. In console mode use `profile <file>`.

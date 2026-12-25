@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Auf-Lichess-spielen-lichess-bot)
+
 SiCE can play public games on Lichess through
 [lichess-bot](https://github.com/lichess-bot-devs/lichess-bot) (Python, runs on macOS, Linux and
 Windows). lichess-bot talks UCI to SiCE; profile and strength are set as UCI options.

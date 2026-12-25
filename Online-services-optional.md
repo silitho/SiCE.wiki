@@ -1,5 +1,7 @@
 <!-- Generated from help.md by website/wiki.py. Changes made here are overwritten. -->
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Online-Dienste-optional)
+
 Only in builds made with `cmake -DSICE_ONLINE=ON` (needs libcurl; the standard build has no
 network code and does not show these options). All three options are off by default; with them
 off SiCE never opens a network connection.
