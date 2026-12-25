@@ -2,6 +2,8 @@
 
 # SiCE Help
 
+[Deutsch](https://github.com/silitho/SiCE/wiki/Startseite)
+
 SiCE is a classical UCI chess engine with around 40 playing styles, human-like levels and an
 explainable evaluation. This wiki describes how to start it, all options and commands, and the
 tools for training, analysis and tuning.
@@ -20,7 +22,6 @@ as a UCI engine, or read [Starting SiCE](https://github.com/silitho/SiCE/wiki/St
 - [Playing strength and style](https://github.com/silitho/SiCE/wiki/Playing-strength-and-style)
 - [Personality profiles](https://github.com/silitho/SiCE/wiki/Personality-profiles)
 - [Opponent profiles](https://github.com/silitho/SiCE/wiki/Opponent-profiles)
-- [Gegner-Steckbriefe (Deutsch)](https://github.com/silitho/SiCE/wiki/Gegner-Steckbriefe)
 
 ## Options and protocols
 
