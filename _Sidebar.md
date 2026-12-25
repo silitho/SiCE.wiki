@@ -12,6 +12,8 @@
 
 - [Playing strength and style](https://github.com/silitho/SiCE/wiki/Playing-strength-and-style)
 - [Personality profiles](https://github.com/silitho/SiCE/wiki/Personality-profiles)
+- [Opponent profiles](https://github.com/silitho/SiCE/wiki/Opponent-profiles)
+- [Gegner-Steckbriefe (Deutsch)](https://github.com/silitho/SiCE/wiki/Gegner-Steckbriefe)
 
 **Options and protocols**
 
