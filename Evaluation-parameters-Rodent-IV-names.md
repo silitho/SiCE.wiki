@@ -78,14 +78,24 @@ difference, the heaviest first, and finally the worst piece of each side:
 fen r2qr1k1/pp1n1pp1/2p2n1p/3pN3/1b1P4/2NBP3/PPQ2PPP/R4RK1 w - - 0 13
 explain
 White is clearly better (+1.72 without a search).
+A short search sees it differently: White is slightly better (+0.37).
 Black's king on g8 is less safe: two white pieces attack the squares around it (+0.91).
 White's pieces and pawns stand on better squares (+0.39).
 White's pieces are more mobile: 26 safe squares against 22 (+0.19).
 ```
 
 - Values are in pawns from White's point of view: `+` is good for White, `-` for Black.
-- There is no search, so `explain` does not see tactics. A position with a mate in one can be
-  "about equal". Use `hint` for the best move and `threat` for what the opponent wants to do.
+- The first line and the reasons come from the evaluation alone. It is wrong when a piece hangs or an
+  exchange is half finished. So a short search checks the verdict, and a second line follows if it
+  finds a mate or comes to a clearly different result:
+
+  ```
+  explain
+  White has a decisive advantage (+4.27 without a search).
+  A short search sees it differently: Black is slightly better (-0.66).
+  ```
+
+- Use `hint` for the best move and `threat` for what the opponent wants to do.
 - Terms worth less than 0.15 pawns are left out. The details after the colon (weak pawns, passed
   pawns, attacked pieces, open files) come from the board; there are at most three per sentence.
 - A safe square is one the piece attacks that no piece of its own side occupies and no enemy pawn
